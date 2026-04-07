@@ -1,0 +1,28 @@
+[
+  {
+    "Name": "Start API, debug Client",
+    "Projects": [
+      {
+        "Path": "ChatServerApi\\ChatServerApi.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "ChatMeisterClient\\ChatMeisterClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "Debug API, start Client",
+    "Projects": [
+      {
+        "Path": "ChatServerApi\\ChatServerApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ChatMeisterClient\\ChatMeisterClient.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ChatMeisterClient (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ChatMeisterClient (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
